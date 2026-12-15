@@ -1,0 +1,27 @@
+Strings:
+- Immutability: Strings are immutable; operations like slice or replace return a new string without changing the original. Indexing (str[0]) and .length work like arrays for reading.
+
+- Searching & Slicing: indexOf(), includes(), startsWith(), endsWith(), slice(start, end), substring(start, end).
+
+- Formatting & Modifying: trim(), toLowerCase(), toUpperCase(), replace(), replaceAll(), repeat().
+
+- Conversion & Interpolation: split(sep) turns a string into an array; array.join(sep) joins it back. Template literals (`Hello ${name}`) embed expressions and support multiline text.
+
+
+
+
+
+Functions: 
+- Declaration vs. Expression vs. Arrow:
+
+- function fn() {} is hoisted and can be called before its line.
+
+- const fn = function() {} is not hoisted as a function body.
+
+- const fn = () => {} has concise syntax and does not bind its own this.
+
+- Parameters, Arguments & return: Parameters are placeholders in the definition; arguments are values passed on call; default parameters set fallback values (x = 1). return sends a value back from the function, while console.log only prints to the console.
+
+- Scope & Closures: Variables live in global, function, or block (let/const) scope. A closure lets an inner function keep access to its outer function's variables even after the outer function finishes.
+
+- Callbacks & Higher-Order Functions: Functions that take another function as an argument or return one, such as map, filter, reduce, and forEach.
